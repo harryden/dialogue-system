@@ -1,7 +1,7 @@
 # Sample Dialogues
 
-Every transcript below was captured by running the code in this repo through a
-pseudo-terminal and pasting the output. None of them were written by hand.
+Transcripts below were captured by running the code through a pseudo-terminal
+and pasting the output. None were written by hand.
 
 The example values in prompts (`e.g., Chicago, Jakarta`) come from
 `random.sample`, so they differ on every run. The rest is deterministic.
