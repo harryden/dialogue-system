@@ -100,7 +100,7 @@ class Frame(ABC):
                 examples = ', '.join(random.sample(self.valid_values, min(2, len(self.valid_values))))
                 user_input = input(f"{chat_bot_name}: Please provide {self.name} (e.g., {examples}) \nYou: ")
                 if not self.fill(user_input):
-                    print(f"{chat_bot_name}: Invalid {self.name}. Valid options: {', '.join(self.valid_values.take(5))}.")
+                    print(f"{chat_bot_name}: Invalid {self.name}. Valid options: {', '.join(self.valid_values[:5])}.")
         else:
             missing = [name for name, slot in self.slots.items() if not slot.is_complete()]
             if missing:
