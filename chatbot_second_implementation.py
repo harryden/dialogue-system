@@ -4,7 +4,7 @@ import random
 from abc import ABC, abstractmethod
 
 # load valid values from the JSON file
-with open("valid_values.json", "r") as f:
+with open("data/valid_values.json", "r") as f:
     valid_data = json.load(f)
 
 # define the chat bot name
