@@ -1,10 +1,16 @@
-# Frame-Based Dialogue System
+# dialogue-system
 
-A small chatbot for weather, restaurant and transit requests, inspired by
-[GUS](https://doi.org/10.1016/0004-3702(77)90018-2), a 1977 dialogue system. Built as two versions, one simpler than the other.
+Chatbot inspired by [GUS](https://doi.org/10.1016/0004-3702(77)90018-2), a 1977 dialogue system.
 
-One is a flat keyword matcher. The other rebuilds around frames that contain
-other frames, where demons and servants appear.
+[Report](docs/report.pdf)
+
+DAT410, Chalmers, 2025, with Elvina Fahlgren
+
+## What This Does
+
+- [chatbot_first_implementation.py](chatbot_first_implementation.py): Keyword matching with flat frames.
+- [chatbot_second_implementation.py](chatbot_second_implementation.py): Frames inside frames, with demons and servants.
+- [sample_dialogues.md](examples/sample_dialogues.md): Example conversations from both.
 
 ## First implementation
 
@@ -75,21 +81,3 @@ the system would do.
 `data/valid_values.json` holds 70 locations, 61 cuisines, 15 date expressions,
 29 time expressions and 3 topic names. Slot values outside that file are
 rejected. Intent keywords are not in it; they sit in `KEYWORDS` in both scripts.
-
-## Layout
-
-```
-chatbot_first_implementation.py    appendix A.1, flat frames
-chatbot_second_implementation.py   appendix A.2, recursive frames
-data/valid_values.json             accepted values
-examples/sample_dialogues.md       captured transcripts
-docs/report.pdf                    course report
-```
-
-## Background
-
-DAT410 Design of AI Systems at Chalmers, module 7 Dialogue Systems, spring 2025.
-Group project with Elvina Fahlgren, and the report opens with a joint
-declaration of equal participation. Scored 100/100.
-
-Requires Python 3.7 or newer.
